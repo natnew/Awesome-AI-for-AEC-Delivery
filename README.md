@@ -628,6 +628,7 @@ Model detail and the number of people involved both grow quickly. Complexity pea
 | Domain | Resource | Description |
 |---|---|---|
 | LLM knowledge | [AECBench](https://github.com/ArchiAI-LAB/AECBench) | 📊 4,800 Chinese-language questions across 23 AEC tasks and 5 cognitive levels (📄 [paper](https://arxiv.org/abs/2509.18776)). |
+| LLM knowledge | [os.construction open data](https://huggingface.co/os-construction) | 📊 US mechanics lien, retainage and prompt payment rules by state with statute links, plus a 242-term construction contract and billing glossary (CC BY 4.0). |
 | Agentic | [AEC-Bench](https://github.com/nomic-ai/aec-bench) | 📊 Multimodal agent tasks on real construction drawing sets (📄 [paper](https://arxiv.org/abs/2603.29199)). |
 | Floor plans | [CubiCasa5K](https://github.com/CubiCasa/CubiCasa5k) | 📊 5,000 annotated raster floor plans. |
 | Floor plans | [FloorPlanCAD](https://floorplancad.github.io) | 📊 Vector CAD floor plans for symbol spotting. |
