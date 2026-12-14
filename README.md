@@ -408,6 +408,7 @@ Model detail and the number of people involved both grow quickly. Complexity pea
 - 🟢 [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source LLM tracing and evaluation built on OpenTelemetry.
 - 🟢 [Inspect AI](https://inspect.aisi.org.uk) - UK AI Security Institute's framework for rigorous LLM and agent evaluations.
 - 🟢📊 [AEC-Bench](https://github.com/nomic-ai/aec-bench) - Multimodal benchmark for agents working on real construction drawings and project documents (📄 [paper](https://arxiv.org/abs/2603.29199)).
+- 🟢📊 [Workgrade Construction](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/studies/approvals#construction) - Tests whether agents flag conflicts between plans and specifications, calculate change orders and wait for approval in 18 simulated estimating tasks.
 
 #### Agentic AEC Research
 
