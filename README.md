@@ -442,6 +442,7 @@ Model detail and the number of people involved both grow quickly. Complexity pea
 - 🟢 [CloudCompare](https://www.cloudcompare.org) - Point cloud and mesh processing and comparison.
 - 🟢 [PDAL](https://pdal.io) - Point Data Abstraction Library for LiDAR pipelines.
 - 🟢 [Segment Anything 2](https://github.com/facebookresearch/sam2) - Promptable segmentation for images and video. Widely used to label site imagery.
+- 🟢 [CADground](https://github.com/flatlogic/cadground) - Agent-controlled inspection and measurement of real-world scans, with editable CAD reconstruction checked against the scan.
 
 #### Spatial Foundation Models & Scene Graphs
 
