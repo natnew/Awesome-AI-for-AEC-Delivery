@@ -591,6 +591,8 @@ Model detail and the number of people involved both grow quickly. Complexity pea
 - 💼 [Togal.AI](https://www.togal.ai) - AI-automated take-off from drawings.
 - 💼 [Kreo](https://www.kreo.net) - Browser-based 2D take-off and estimating with AI auto-measure, auto-count and an approval-gated agent.
 - 💼 [Beam AI](https://www.ibeam.ai) - AI take-off from PDF plan sets and specifications, with human quality review before delivery.
+- 💼 [Dooza Takeoff](https://www.dooza.ai/takeoff) - AI-assisted quantity take-off from PDF plans with human estimator QA, 10-hour turnaround, and a free browser-based PDF takeoff tool (US CSI, AU ANZSMM, UK NRM2).
+- 🛠️ [Construction BOQ & Takeoff Templates](https://github.com/sibi-narendran/construction-boq-takeoff-templates) - MIT-licensed Excel Bill of Quantities and quantity take-off templates for US CSI MasterFormat, AU ANZSMM, and UK NRM2 with worked drywall and roofing examples.
 
 ### Planning, Scheduling & Cost
 
