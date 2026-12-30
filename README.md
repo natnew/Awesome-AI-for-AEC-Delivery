@@ -596,6 +596,7 @@ Model detail and the number of people involved both grow quickly. Complexity pea
 
 - 💼 [ALICE Technologies](https://www.alicetechnologies.com) - Generative construction scheduling and scenario simulation.
 - 💼 [nPlan](https://www.nplan.io) - Schedule risk forecasting trained on hundreds of thousands of past projects.
+- 💼 [PayAppCheck](https://payappcheck.com) - Makes G702/G703-style construction payment applications and checks received ones: an AI model reads the PDF or Excel file, fixed rules recalculate every total, and a person confirms the figures.
 - 💼 [Procore](https://www.procore.com) - Construction management platform with embedded AI agents.
 
 ### Site Progress & Quality Monitoring
