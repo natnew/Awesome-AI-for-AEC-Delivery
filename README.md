@@ -371,6 +371,7 @@ Model detail and the number of people involved both grow quickly. Complexity pea
 #### MCP Servers for AEC Tools
 
 - 💼 [Autodesk Revit Public MCP Server](https://www.autodesk.com/blogs/aec/2026/06/17/revit-public-mcp-server/) - Autodesk's official, supported MCP server for Revit 2027. It works with any MCP-compatible LLM client.
+- 💼 [AEC Pilot](https://www.aecpilot.com/mcp-guides) - Local MCP servers for Revit, AutoCAD, Civil 3D, Navisworks and five more Autodesk programs, with a read-only mode and approval before code runs.
 - 🎓 [Revit Gen AI: MCP, RAG and Vibe](https://blog.autodesk.io/revit-gen-ai-mcp-rag-and-vibe/) - Autodesk developer blog on community Revit MCP experiments.
 - 🟢 [mcp-servers-for-revit](https://github.com/mcp-servers-for-revit) - Community framework that pairs a Node.js MCP server with a C# Revit add-in over WebSockets (Revit 2020–2026).
 - 🟢 [revit-mcp](https://github.com/revit-mcp) - Original community Revit MCP server and plug-in.
